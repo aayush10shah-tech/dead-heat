@@ -1,0 +1,6 @@
+# Cy and Dee tie for last. Either way, Ana wins.
+candidates: Ana; Ben; Cy; Dee
+9: Ana > Ben
+6: Ben > Ana
+3: Cy > Ana
+3: Dee > Ana

@@ -1,0 +1,8 @@
+# Every ballot below has something wrong with it, except the first.
+candidates: Ana; Ben; Cy
+4: Ana > Ben
+3: Ben > Ben
+2: Anna > Cy
+1.5: Cy
+Ana > > Cy
+Ana = Ben > Cy

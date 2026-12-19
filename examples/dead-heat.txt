@@ -1,0 +1,7 @@
+# Ben and Cy tie for last, and who goes out decides the election.
+candidates: Ana; Ben; Cy
+8: Ana > Ben
+6: Ben > Cy
+6: Cy > Ben
+1: Ana
+2:
