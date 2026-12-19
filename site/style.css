@@ -1,0 +1,69 @@
+/* Looks like a returning officer's count sheet: ruled paper, ink, one red pen. */
+:root {
+  --ink: #17324d;
+  --soft: #51677c;
+  --rule: #b9c6d1;
+  --sheet: #ffffff;
+  --desk: #dfe7ec;
+  --red: #b3261e;
+  --hatch: #cfd9e1;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font: 1rem/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+h1, h2, h3, legend, th { font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; font-weight: 500; }
+header, main, footer { max-width: 78rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; padding-top: 1.25rem; padding-bottom: 1rem; }
+h1 { margin: 0; font-size: 2rem; }
+header p { margin: 0; max-width: 60ch; color: var(--soft); }
+main { display: grid; grid-template-columns: minmax(18rem, 2fr) minmax(0, 3fr); gap: 1.25rem; align-items: start; }
+section { background: var(--sheet); border: 1px solid var(--ink); padding: 1rem 1.25rem 1.25rem; min-width: 0; }
+h2 { margin: 0 0 .75rem; font-size: 1.25rem; }
+.pick { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: center; }
+select { font: inherit; color: inherit; padding: .35rem .5rem; background: #fff; border: 1px solid var(--ink); border-radius: 0; max-width: 100%; }
+fieldset { border: 0; padding: 0; margin: .75rem 0 0; display: flex; flex-wrap: wrap; gap: 0 1.25rem; align-items: center; }
+legend { float: left; padding: 0; margin-right: 1.25rem; font-family: inherit; }
+label { min-height: 2rem; display: inline-flex; align-items: center; gap: .4rem; }
+input { accent-color: var(--ink); width: 1.1rem; height: 1.1rem; margin: 0; flex: none; }
+textarea {
+  display: block; width: 100%; height: 18rem; resize: vertical; padding: .6rem .75rem;
+  font: .95rem/1.6rem Consolas, Menlo, monospace; color: inherit; background: #fff;
+  border: 1px solid var(--ink); border-radius: 0; margin-bottom: .5rem;
+}
+.help { margin: .25rem 0 .6rem; font-size: .9rem; color: var(--soft); }
+code { font-family: Consolas, Menlo, monospace; }
+:focus-visible { outline: 3px solid #d98200; outline-offset: 2px; }
+
+#headline { font-size: 1.9rem; line-height: 1.2; margin-bottom: 1rem; overflow-wrap: anywhere; }
+#headline.open, #headline.stopped { color: var(--red); }
+.route + .route { margin-top: 1.5rem; border-top: 3px double var(--ink); padding-top: 1.25rem; }
+.route h3 { margin: 0 0 .5rem; font-size: 1.15rem; overflow-wrap: anywhere; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { border: 1px solid var(--rule); padding: .35rem .6rem; text-align: right; }
+thead th { border-bottom: 2px solid var(--ink); white-space: nowrap; }
+th:first-child { text-align: left; overflow-wrap: anywhere; min-width: 7rem; }
+td.elected { background: var(--ink); color: #fff; font-weight: 600; }
+td.leaving { color: var(--red); text-decoration: line-through; text-decoration-thickness: 2px; }
+td.gone { background: repeating-linear-gradient(135deg, #fff 0 5px, var(--hatch) 5px 6px); }
+tr.spent th, tr.spent td { color: var(--soft); font-family: inherit; font-size: .9rem; }
+ol { margin: .75rem 0 0; padding-left: 1.5rem; }
+li { overflow-wrap: anywhere; }
+li.matters { color: var(--red); }
+.facts { margin-top: 1.25rem; border-top: 1px solid var(--ink); padding-top: .75rem; overflow-wrap: anywhere; }
+.facts p { margin: 0 0 .4rem; }
+.problems { list-style: none; padding: 0; margin: 0; }
+.problems li { border-top: 1px solid var(--rule); padding: .45rem 0; }
+.left-out { border: 2px solid var(--red); padding: .6rem .9rem; margin-bottom: 1rem; }
+.left-out h3 { margin: 0 0 .4rem; color: var(--red); font-size: 1.05rem; }
+footer { padding-top: 1rem; padding-bottom: 2rem; font-size: .9rem; color: var(--soft); }
+a { color: var(--ink); }
+@media (max-width: 52rem) {
+  main { grid-template-columns: minmax(0, 1fr); }
+  textarea { height: 12rem; }
+}

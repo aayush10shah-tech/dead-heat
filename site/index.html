@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Dead Heat: count ranked ballots without a hidden coin flip</title>
+  <meta name="description" content="Count ranked-choice ballots in your browser. When a tie decides the election, Dead Heat says so and shows every possible winner.">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Dead Heat</h1>
+    <p>Counts ranked ballots. If a tie decides the winner, it tells you, instead of quietly picking someone.</p>
+  </header>
+  <main>
+    <section class="ballots" aria-labelledby="ballots-title">
+      <h2 id="ballots-title">Ballots</h2>
+      <label class="pick">Try an example
+        <select id="example">
+          <option value="dead-heat.txt">A tie that decides it</option>
+          <option value="harmless-tie.txt">A tie that changes nothing</option>
+          <option value="clear-win.txt">A clear win</option>
+          <option value="google-form.csv">A Google Forms export</option>
+          <option value="broken.txt">Ballots with mistakes</option>
+          <option value="" hidden>Your own ballots</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Format</legend>
+        <label><input type="radio" name="format" value="list" checked> List</label>
+        <label><input type="radio" name="format" value="grid"> Spreadsheet</label>
+      </fieldset>
+      <p id="format-help" class="help"></p>
+      <textarea id="input" aria-labelledby="ballots-title" aria-describedby="format-help" spellcheck="false" autocomplete="off" wrap="off"></textarea>
+      <label class="check"><input type="checkbox" id="set-aside"> Leave unclear ballots out, and list them</label>
+      <p class="help">Ballots stay in this browser tab. Nothing is uploaded.</p>
+    </section>
+    <section class="result" aria-labelledby="headline">
+      <h2 id="headline" role="status"></h2>
+      <div id="details"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Made by Aayush Shah with the assistance of Claude Code. <a href="https://github.com/aayush10shah-tech/dead-heat">Code, tests and limits</a></p>
+  </footer>
+</body>
+</html>
