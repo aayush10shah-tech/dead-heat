@@ -1,0 +1,15 @@
+{
+  "name": "dead-heat",
+  "version": "1.0.0",
+  "description": "A ranked-choice vote counter that never flips a hidden coin.",
+  "type": "module",
+  "bin": { "dead-heat": "src/cli.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "mutants": "node scripts/mutants.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "license": "MIT"
+}
