@@ -6,6 +6,8 @@ Code Olympics Winter Championship 2026. Discipline: **Precision**.
 
 Live page: https://aayush10shah-tech.github.io/dead-heat/
 
+Demo video (94 seconds): https://youtu.be/fX7QnOinyy8
+
 In ranked-choice voting the last-placed candidate goes out each round and their votes move on. Small elections, such as a club choosing a president, often have two candidates tied for last. A counter has to drop one of them, and that choice can decide the election. If it goes by list order or a random number without saying so, nobody finds out.
 
 Dead Heat follows every way each tie could break. Then it tells you one of two things:
@@ -102,6 +104,6 @@ Cy
 
 ## How AI was used
 
-This project was made by Aayush Shah with the assistance of Claude Code. Claude was used to propose the idea, write the code and test features, and draft the write-up, slides and demo video. For this project there are no slides or video. No AI runs inside the program.
+This project was made by Aayush Shah with the assistance of Claude Code. Claude was used to propose the idea, write the code and test features, and draft the write-up, slides and demo video. For this project there are no slides, and the video's narration is a computer voice (Kokoro). No AI runs inside the program.
 
 All code was written after kickoff on 18 December 2026, and the commit history shows the build. The MIT license text is standard.
